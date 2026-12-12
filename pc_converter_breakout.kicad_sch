@@ -1537,7 +1537,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal"
+		(property "Footprint" "custom:JST_XH_S4B-XH-A-1_1x04_P2.50mm_Horizontal"
 			(at 96.52 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -1583,7 +1583,7 @@
 			(uuid "895a495c-073a-4c4b-8b33-952a4d512d77")
 		)
 		(instances
-			(project "MooShuPork"
+			(project "pc_converter_breakout"
 				(path "/6ca30761-7ac0-42ef-931c-84e91ac6ebb3"
 					(reference "J1")
 					(unit 1)
@@ -1665,7 +1665,7 @@
 			(uuid "11d18f0b-754f-477d-aaaa-1e283e25a3f8")
 		)
 		(instances
-			(project "MooShuPork"
+			(project "pc_converter_breakout"
 				(path "/6ca30761-7ac0-42ef-931c-84e91ac6ebb3"
 					(reference "R1")
 					(unit 1)
@@ -1742,7 +1742,7 @@
 			(uuid "8411aecd-7abc-415a-b4df-ddb647912338")
 		)
 		(instances
-			(project "MooShuPork"
+			(project "pc_converter_breakout"
 				(path "/6ca30761-7ac0-42ef-931c-84e91ac6ebb3"
 					(reference "#PWR024")
 					(unit 1)
@@ -1820,7 +1820,7 @@
 			(uuid "51fe234d-c512-4ce3-8a94-c33e9f30b97a")
 		)
 		(instances
-			(project "MooShuPork"
+			(project "pc_converter_breakout"
 				(path "/6ca30761-7ac0-42ef-931c-84e91ac6ebb3"
 					(reference "#PWR021")
 					(unit 1)
@@ -1966,7 +1966,7 @@
 			(uuid "09ae1095-9d67-4325-83d8-a29125fedef4")
 		)
 		(instances
-			(project "MooShuPork"
+			(project "pc_converter_breakout"
 				(path "/6ca30761-7ac0-42ef-931c-84e91ac6ebb3"
 					(reference "U3")
 					(unit 1)
@@ -2044,7 +2044,7 @@
 			(uuid "4b24f8f5-c01f-4514-b564-77a9ac39b078")
 		)
 		(instances
-			(project "MooShuPork"
+			(project "pc_converter_breakout"
 				(path "/6ca30761-7ac0-42ef-931c-84e91ac6ebb3"
 					(reference "#PWR022")
 					(unit 1)
@@ -2122,7 +2122,7 @@
 			(uuid "debf78fe-10d5-482b-aee0-97732fe91dc7")
 		)
 		(instances
-			(project "MooShuPork"
+			(project "pc_converter_breakout"
 				(path "/6ca30761-7ac0-42ef-931c-84e91ac6ebb3"
 					(reference "#PWR018")
 					(unit 1)
@@ -2200,7 +2200,7 @@
 			(uuid "5cb6eac1-a453-4f19-9531-36dc7b74b5a0")
 		)
 		(instances
-			(project "MooShuPork"
+			(project "pc_converter_breakout"
 				(path "/6ca30761-7ac0-42ef-931c-84e91ac6ebb3"
 					(reference "#PWR023")
 					(unit 1)
@@ -2278,7 +2278,7 @@
 			(uuid "3d852ebd-0aac-473b-9a58-c3d9c5315e6d")
 		)
 		(instances
-			(project "MooShuPork"
+			(project "pc_converter_breakout"
 				(path "/6ca30761-7ac0-42ef-931c-84e91ac6ebb3"
 					(reference "#PWR020")
 					(unit 1)
@@ -2360,7 +2360,7 @@
 			(uuid "11d18f0b-754f-477d-aaaa-1e283e25a3f9")
 		)
 		(instances
-			(project "MooShuPork"
+			(project "pc_converter_breakout"
 				(path "/6ca30761-7ac0-42ef-931c-84e91ac6ebb3"
 					(reference "R2")
 					(unit 1)
